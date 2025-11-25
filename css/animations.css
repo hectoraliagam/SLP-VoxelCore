@@ -1,9 +1,21 @@
+/* Grid animation */
+.hero::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 25px,
+    var(--neon-green) 25px,
+    var(--neon-green) 50px
+  );
+  animation: gridAnim 20s linear infinite;
+  opacity: .1s;
+}
+
 @keyframes gridAnim {
   0% { transform: translate(0, 0); }
   100% { transform: translate(-50px, -50px); }
-}
-
-.cta-button:hover {
-  transform: scale(1.1);
-  box-shadow: 0 0 30px var(--neon-green);
 }
