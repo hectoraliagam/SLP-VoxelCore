@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxelCore - Mundo Abierto 2D</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/785/785116.png" alt="VoxelCore Logo">
+            <h1>VoxelCore</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#features">Características</a></li>
+            <li><a href="#screenshots">Galería</a></li>
+            <li><a href="#download">Descargar</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Explora Mundos Infinitos</h2>
+            <p>Construye, lucha y sobrevive en un universo pixelado</p>
+            <button class="cta-button">¡Jugar Ahora!</button>
+        </div>
+        <div class="pixel-character"></div>
+    </section>
+
+    <!-- Sección Características -->
+    <section id="features" class="features">
+        <h2 class="section-title">Características Épicas</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-globe-americas"></i>
+                <h3>Mundo Infinito</h3>
+                <p>Generación procedural de biomas únicos</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-tools"></i>
+                <h3>Crafting Complejo</h3>
+                <p>+500 recetas para descubrir</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Multijugador</h3>
+                <p>Hasta 16 jugadores en línea</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Galería -->
+    <section id="screenshots" class="screenshots">
+        <h2 class="section-title">Capturas del Juego</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" style="background-image: url('https://picsum.photos/400/300?1')"></div>
+            <div class="gallery-item" style="background-image: url('https://picsum.photos/400/300?2')"></div>
+            <div class="gallery-item" style="background-image: url('https://picsum.photos/400/300?3')"></div>
+        </div>
+    </section>
+
+    <!-- Sección Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>¡Únete a la Aventura!</h2>
+            <p>Recibe actualizaciones exclusivas y contenido especial</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Ingresa tu email" required>
+                <button type="submit">Suscribirse</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-discord"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2024 VoxelCore. Todos los derechos reservados</p>
+        <div class="voxel-art"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
