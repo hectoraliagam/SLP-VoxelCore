@@ -1,0 +1,9 @@
+@keyframes gridAnim {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-50px, -50px); }
+}
+
+.cta-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px var(--neon-green);
+}
