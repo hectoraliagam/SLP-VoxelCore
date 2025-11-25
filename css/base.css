@@ -1,0 +1,18 @@
+:root {
+  --neon-green: #00ff88;
+  --dark-bg: #0a0a0a;
+  --pixel-border: 2px solid #333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Silkscreen', cursive;
+}
+
+body {
+  background: var(--dark-bg);
+  color: white;
+  overflow-x: hidden;
+}
